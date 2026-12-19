@@ -8,5 +8,6 @@
   "sha256": "23ba87b5ec8ac489b4980f568ff892c5d138c2876ed973b01c1da4a95fd44ba8",
   "spec_version": "2.30",
   "title": "OpenStack Network API",
-  "openstack_release": "2026.2"
+  "openstack_release": "2026.2",
+  "openstack_service_version": "29.0.0"
 }
